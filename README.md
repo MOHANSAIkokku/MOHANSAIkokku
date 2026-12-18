@@ -13,6 +13,9 @@ About Me: AI & ML student with hands-on experience in machine learning, NLP, Pyt
   <a href="mailto:mohansaikokku@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
   </a>
+  <a href="https://mohansaikokku.github.io/MOHAN-PORTFOLIO/">
+    <img src="https://img.shields.io/badge/Portfolio-4CAF50?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio">
+  </a>
 </p>
  
 # 💻 Tech Stack:
@@ -33,4 +36,3 @@ About Me: AI & ML student with hands-on experience in machine learning, NLP, Pyt
 [![](https://komarev.com/ghpvc/?username=MOHANSAIkokku&icon=0&color=0)](https://visitcount.itsvg.in)
  
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
- 
