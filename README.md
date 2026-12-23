@@ -33,6 +33,6 @@ About Me: AI & ML student with hands-on experience in machine learning, NLP, Pyt
 ![](https://github-contributor-stats.vercel.app/api?username=MOHANSAIkokku&limit=5&theme=dark&combine_all_yearly_contributions=true)
  
 ---
-[![](https://komarev.com/ghpvc/?username=MOHANSAIkokku&icon=0&color=0)](https://visitcount.itsvg.in)
+
  
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
